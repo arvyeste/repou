@@ -3,7 +3,7 @@
 > Rata-rata cost yang kamu bayar untuk 1 klik iklan.
 
 **Funnel stage:** Traffic · **Kategori:** Digital Marketing  
-**Kalkulator interaktif:** [Cost per Click (CPC) di arvyeste.com](https://arvyeste.com/marketing-tools/kpi-library/cpc/)
+**Kalkulator:** [Hitung CPC di kalkulator lite](https://arvyeste.github.io/repou/#cpc)
 
 ## Yang kamu butuhkan
 
@@ -82,4 +82,4 @@ Data ini dari campaign di Amerika Serikat, dan cost per klik di pasar lain bisa 
 
 ---
 
-Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY 4.0](../LICENSE).
+Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY-NC 4.0](../LICENSE): untuk edukasi dan keperluan non-komersial.

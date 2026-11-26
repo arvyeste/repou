@@ -3,7 +3,7 @@
 > Berapa orang unik yang melihat iklan kamu, dan rata-rata berapa kali tiap orang melihatnya.
 
 **Funnel stage:** Awareness · **Kategori:** Digital Marketing  
-**Kalkulator interaktif:** [Reach & Frequency di arvyeste.com](https://arvyeste.com/marketing-tools/kpi-library/reach-frequency/)
+**Kalkulator:** [Hitung Reach di kalkulator lite](https://arvyeste.github.io/repou/#reach-frequency)
 
 ## Yang kamu butuhkan
 
@@ -67,4 +67,4 @@ Frequency ideal yang berlaku buat semua campaign itu enggak ada. Angka yang pas 
 
 ---
 
-Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY 4.0](../LICENSE).
+Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY-NC 4.0](../LICENSE): untuk edukasi dan keperluan non-komersial.

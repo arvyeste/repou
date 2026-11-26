@@ -3,7 +3,7 @@
 > Berapa revenue yang balik dari setiap Rp1 yang kamu keluarkan untuk iklan.
 
 **Funnel stage:** Revenue · **Kategori:** Digital Marketing  
-**Kalkulator interaktif:** [Return on Ad Spend (ROAS) di arvyeste.com](https://arvyeste.com/marketing-tools/kpi-library/roas/)
+**Kalkulator:** [Hitung ROAS di kalkulator lite](https://arvyeste.github.io/repou/#roas)
 
 ## Yang kamu butuhkan
 
@@ -86,4 +86,4 @@ Angka Triple Whale ini median brand e-commerce di Meta Ads, dan wilayahnya engga
 
 ---
 
-Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY 4.0](../LICENSE).
+Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY-NC 4.0](../LICENSE): untuk edukasi dan keperluan non-komersial.

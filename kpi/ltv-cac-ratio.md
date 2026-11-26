@@ -3,7 +3,7 @@
 > Perbandingan nilai customer dengan cost untuk mendapatkannya.
 
 **Funnel stage:** Retention · **Kategori:** Digital Marketing  
-**Kalkulator interaktif:** [LTV:CAC Ratio di arvyeste.com](https://arvyeste.com/marketing-tools/kpi-library/ltv-cac-ratio/)
+**Kalkulator:** [Hitung LTV:CAC di kalkulator lite](https://arvyeste.github.io/repou/#ltv-cac-ratio)
 
 ## Yang kamu butuhkan
 
@@ -75,4 +75,4 @@ Ini aturan praktis dari praktisi SaaS dan investor, bukan rata-rata industri. Bu
 
 ---
 
-Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY 4.0](../LICENSE).
+Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY-NC 4.0](../LICENSE): untuk edukasi dan keperluan non-komersial.

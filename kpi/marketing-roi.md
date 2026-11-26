@@ -3,7 +3,7 @@
 > Profit yang dihasilkan marketing dibandingkan dengan cost-nya.
 
 **Funnel stage:** Revenue · **Kategori:** Digital Marketing  
-**Kalkulator interaktif:** [Marketing ROI di arvyeste.com](https://arvyeste.com/marketing-tools/kpi-library/marketing-roi/)
+**Kalkulator:** [Hitung ROI di kalkulator lite](https://arvyeste.github.io/repou/#marketing-roi)
 
 ## Yang kamu butuhkan
 
@@ -74,4 +74,4 @@ ROI yang layak tergantung risiko, jangka waktu, dan pilihan investasi lain di bi
 
 ---
 
-Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY 4.0](../LICENSE).
+Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY-NC 4.0](../LICENSE): untuk edukasi dan keperluan non-komersial.

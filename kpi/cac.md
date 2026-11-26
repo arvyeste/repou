@@ -3,7 +3,7 @@
 > Total cost untuk dapat 1 customer baru.
 
 **Funnel stage:** Retention · **Kategori:** Digital Marketing  
-**Kalkulator interaktif:** [Customer Acquisition Cost (CAC) di arvyeste.com](https://arvyeste.com/marketing-tools/kpi-library/cac/)
+**Kalkulator:** [Hitung CAC di kalkulator lite](https://arvyeste.github.io/repou/#cac)
 
 ## Yang kamu butuhkan
 
@@ -72,4 +72,4 @@ CAC baru bermakna kalau dibandingkan dengan nilai customer (CLV). Jadi patokanny
 
 ---
 
-Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY 4.0](../LICENSE).
+Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY-NC 4.0](../LICENSE): untuk edukasi dan keperluan non-komersial.

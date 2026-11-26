@@ -3,7 +3,7 @@
 > Rata-rata cost yang kamu keluarkan untuk dapat 1 lead.
 
 **Funnel stage:** Conversion · **Kategori:** Digital Marketing  
-**Kalkulator interaktif:** [Cost per Lead (CPL) di arvyeste.com](https://arvyeste.com/marketing-tools/kpi-library/cpl/)
+**Kalkulator:** [Hitung CPL di kalkulator lite](https://arvyeste.github.io/repou/#cpl)
 
 ## Yang kamu butuhkan
 
@@ -91,4 +91,4 @@ Data ini dari campaign di Amerika Serikat (April 2024 sampai pertengahan 2025), 
 
 ---
 
-Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY 4.0](../LICENSE).
+Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY-NC 4.0](../LICENSE): untuk edukasi dan keperluan non-komersial.

@@ -3,7 +3,7 @@
 > Advertising cost untuk setiap purchase yang tercatat.
 
 **Funnel stage:** Conversion · **Kategori:** Digital Marketing  
-**Kalkulator interaktif:** [Cost per Purchase (CPP) di arvyeste.com](https://arvyeste.com/marketing-tools/kpi-library/cost-per-purchase/)
+**Kalkulator:** [Hitung CPP di kalkulator lite](https://arvyeste.github.io/repou/#cost-per-purchase)
 
 ## Yang kamu butuhkan
 
@@ -77,4 +77,4 @@ Triple Whale menyebut angka ini CPA untuk brand e-commerce, yang sebagian besar 
 
 ---
 
-Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY 4.0](../LICENSE).
+Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY-NC 4.0](../LICENSE): untuk edukasi dan keperluan non-komersial.

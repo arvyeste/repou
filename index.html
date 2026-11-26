@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalkulator KPI Digital Marketing (lite)</title>
+<meta name="description" content="Kalkulator sederhana untuk 18 KPI digital marketing: ROAS, CPL, CPA, CTR, CPC, CPM, CAC, CLV, dan lainnya. Untuk edukasi, CC BY-NC 4.0.">
+<style>
+  :root { --bg: #ffffff; --fg: #142733; --muted: #4b6068; --line: #d9e2e2; --soft: #f1f6f5; --accent: #39696b; --bad: #ad4b35; color-scheme: light; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #10191f; --fg: #e6eef0; --muted: #9fb3ba; --line: #2a3a42; --soft: #172229; --accent: #7fb5b6; --bad: #f0a08c; color-scheme: dark; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 24px 16px 48px; }
+  header h1 { margin: 0 0 6px; font-size: clamp(26px, 4vw, 36px); line-height: 1.15; letter-spacing: -.02em; }
+  header p { margin: 0; color: var(--muted); max-width: 40em; }
+  nav.stages { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 8px; }
+  nav.stages a { font-size: 14px; color: var(--fg); text-decoration: none; border: 1px solid var(--line); border-radius: 99px; padding: 4px 12px; }
+  nav.stages a:hover, nav.stages a:focus-visible { border-color: var(--accent); }
+  h2 { margin: 32px 0 4px; font-size: 20px; }
+  h2 + p.hint { margin: 0 0 12px; color: var(--muted); font-size: 14px; }
+  .grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); }
+  .kpi { border: 1px solid var(--line); border-radius: 12px; padding: 16px; background: var(--soft); scroll-margin-top: 12px; }
+  .kpi:target { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); }
+  .abbr { font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+  .kpi h3 { margin: 2px 0 4px; font-size: 17px; }
+  .kpi p { margin: 0 0 10px; font-size: 14px; color: var(--muted); }
+  .formula { font-family: ui-monospace, Consolas, monospace; font-size: 13px; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; margin-bottom: 10px; overflow-wrap: anywhere; }
+  label { display: grid; gap: 3px; font-size: 13px; margin-bottom: 8px; }
+  input { font: inherit; font-size: 16px; width: 100%; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--fg); font-variant-numeric: tabular-nums; }
+  input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .out { border-top: 1px solid var(--line); margin-top: 4px; padding-top: 8px; }
+  .out span { font-size: 13px; color: var(--muted); }
+  output { display: block; font-size: 24px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .hintmsg { min-height: 1.2em; margin: 2px 0 0; font-size: 13px; color: var(--bad); }
+  .more { font-size: 13px; color: var(--accent); }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+  footer a, .more { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Kalkulator KPI Digital Marketing</h1>
+    <p>Versi lite: 18 kalkulator dalam 1 halaman, tanpa grafik. Isi angka kamu, hasilnya langsung muncul. Angka bisa ditulis <code>5.000.000</code> atau <code>5000000</code>, desimal pakai koma.</p>
+  </header>
+  <nav class="stages" aria-label="Funnel stage"><a href="#stage-awareness">Awareness</a><a href="#stage-traffic">Traffic</a><a href="#stage-conversion">Conversion</a><a href="#stage-revenue">Revenue</a><a href="#stage-retention">Retention</a></nav>
+  <main id="kpis"><noscript><p>Kalkulator butuh JavaScript. Penjelasan dan rumus tiap KPI tetap bisa kamu baca di folder <code>kpi/</code>.</p></noscript></main>
+  <footer>
+    <p>Dari <a href="https://github.com/arvyeste/repou">KPI Library untuk Digital Marketing</a> oleh Arvy Este Chandra (<a href="https://arvyeste.com/">arvyeste.com</a>). Lisensi <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>: untuk edukasi dan keperluan non-komersial.</p>
+  </footer>
+</div>
+<script>
+const DATA = {"stages":[{"key":"awareness","label":"Awareness","hint":"Reach & visibility","kpis":[{"slug":"reach-frequency","abbr":"Reach","title":"Reach & Frequency","summary":"Berapa orang unik yang melihat iklan kamu, dan rata-rata berapa kali tiap orang melihatnya.","formula":"Frequency = Impressions ÷ Reach","calc":"impressions / reach","inputs":[{"key":"impressions","label":"Impressions","value":"120.000"},{"key":"reach","label":"Reach","value":"50.000"}],"decimals":1,"prefix":"","suffix":""},{"slug":"impressions","abbr":"Impressions","title":"Impressions","summary":"Total berapa kali iklan atau konten kamu ditampilkan.","formula":"Impressions = Budget ÷ CPM × 1.000","calc":"budget / cpm * 1000","inputs":[{"key":"budget","label":"Budget (Rp)","value":"5.000.000"},{"key":"cpm","label":"CPM (Rp)","value":"25.000"}],"decimals":0,"prefix":"","suffix":""},{"slug":"cpm","abbr":"CPM","title":"Cost per Mille","summary":"Cost yang kamu bayar untuk setiap 1.000 impressions.","formula":"CPM = Ad cost ÷ Impressions × 1.000","calc":"spend / impressions * 1000","inputs":[{"key":"spend","label":"Ad cost (Rp)","value":"5.000.000"},{"key":"impressions","label":"Impressions","value":"200.000"}],"decimals":0,"prefix":"Rp ","suffix":""}]},{"key":"traffic","label":"Traffic","hint":"Clicks & visits","kpis":[{"slug":"ctr","abbr":"CTR","title":"Click-through Rate","summary":"Persentase impressions iklan yang berujung klik.","formula":"CTR = Clicks ÷ Impressions × 100%","calc":"clicks / impressions * 100","inputs":[{"key":"clicks","label":"Clicks","value":"184"},{"key":"impressions","label":"Impressions","value":"10.000"}],"decimals":2,"prefix":"","suffix":"%"},{"slug":"cpc","abbr":"CPC","title":"Cost per Click","summary":"Rata-rata cost yang kamu bayar untuk 1 klik iklan.","formula":"CPC = Ad cost ÷ Clicks","calc":"spend / clicks","inputs":[{"key":"spend","label":"Ad cost (Rp)","value":"2.450.000"},{"key":"clicks","label":"Clicks","value":"1.000"}],"decimals":0,"prefix":"Rp ","suffix":""},{"slug":"engagement-rate","abbr":"GA4","title":"Engagement Rate (GA4)","summary":"Persentase session yang beneran berinteraksi dengan website kamu, menurut definisi GA4.","formula":"GA4 = Engaged sessions ÷ Sessions × 100%","calc":"engaged / sessions * 100","inputs":[{"key":"engaged","label":"Engaged sessions","value":"620"},{"key":"sessions","label":"Sessions","value":"1.000"}],"decimals":1,"prefix":"","suffix":"%"}]},{"key":"conversion","label":"Conversion","hint":"Leads & purchases","kpis":[{"slug":"conversion-rate","abbr":"CVR","title":"Conversion Rate","summary":"Persentase kunjungan atau klik yang berakhir jadi conversion, misalnya purchase atau isi form.","formula":"CVR = Conversions ÷ Sessions atau clicks × 100%","calc":"conversions / visits * 100","inputs":[{"key":"conversions","label":"Conversions","value":"27"},{"key":"visits","label":"Sessions atau clicks","value":"1.000"}],"decimals":2,"prefix":"","suffix":"%"},{"slug":"cpl","abbr":"CPL","title":"Cost per Lead","summary":"Rata-rata cost yang kamu keluarkan untuk dapat 1 lead.","formula":"CPL = Total cost ÷ Leads","calc":"spend / leads","inputs":[{"key":"spend","label":"Total cost (Rp)","value":"5.000.000"},{"key":"leads","label":"Leads","value":"250"}],"decimals":0,"prefix":"Rp ","suffix":""},{"slug":"cpa","abbr":"CPA","title":"Cost per Acquisition","summary":"Rata-rata cost untuk dapat 1 conversion, misalnya purchase atau pendaftaran.","formula":"CPA = Ad cost ÷ Conversions","calc":"spend / conversions","inputs":[{"key":"spend","label":"Ad cost (Rp)","value":"8.500.000"},{"key":"conversions","label":"Conversions","value":"100"}],"decimals":0,"prefix":"Rp ","suffix":""},{"slug":"cost-per-purchase","abbr":"CPP","title":"Cost per Purchase","summary":"Advertising cost untuk setiap purchase yang tercatat.","formula":"CPP = Ad cost ÷ Purchases","calc":"spend / purchases","inputs":[{"key":"spend","label":"Ad cost (Rp)","value":"6.000.000"},{"key":"purchases","label":"Purchases","value":"80"}],"decimals":0,"prefix":"Rp ","suffix":""}]},{"key":"revenue","label":"Revenue","hint":"Return on spend","kpis":[{"slug":"roas","abbr":"ROAS","title":"Return on Ad Spend","summary":"Berapa revenue yang balik dari setiap Rp1 yang kamu keluarkan untuk iklan.","formula":"ROAS = Revenue dari iklan ÷ Ad cost","calc":"revenue / spend","inputs":[{"key":"revenue","label":"Revenue dari iklan (Rp)","value":"20.000.000"},{"key":"spend","label":"Ad cost (Rp)","value":"5.000.000"}],"decimals":1,"prefix":"","suffix":"x"},{"slug":"aov","abbr":"AOV","title":"Average Order Value","summary":"Nilai rata-rata 1 transaksi di toko kamu.","formula":"AOV = Revenue ÷ Orders","calc":"revenue / orders","inputs":[{"key":"revenue","label":"Revenue (Rp)","value":"45.000.000"},{"key":"orders","label":"Orders","value":"150"}],"decimals":0,"prefix":"Rp ","suffix":""},{"slug":"mer","abbr":"MER","title":"Marketing Efficiency Ratio","summary":"Total revenue dibagi total marketing cost, dari semua channel sekaligus.","formula":"MER = Total revenue ÷ Total marketing cost","calc":"revenue / cost","inputs":[{"key":"revenue","label":"Total revenue (Rp)","value":"300.000.000"},{"key":"cost","label":"Total marketing cost (Rp)","value":"60.000.000"}],"decimals":1,"prefix":"","suffix":"x"},{"slug":"marketing-roi","abbr":"ROI","title":"Marketing ROI","summary":"Profit yang dihasilkan marketing dibandingkan dengan cost-nya.","formula":"ROI = (Gross profit − Marketing cost) ÷ Marketing cost × 100%","calc":"(profit - cost) / cost * 100","inputs":[{"key":"profit","label":"Gross profit (Rp)","value":"25.000.000"},{"key":"cost","label":"Marketing cost (Rp)","value":"10.000.000"}],"decimals":0,"prefix":"","suffix":"%"}]},{"key":"retention","label":"Retention","hint":"Unit economics & LTV","kpis":[{"slug":"cac","abbr":"CAC","title":"Customer Acquisition Cost","summary":"Total cost untuk dapat 1 customer baru.","formula":"CAC = Total sales & marketing cost ÷ New customers","calc":"cost / customers","inputs":[{"key":"cost","label":"Sales & marketing cost (Rp)","value":"50.000.000"},{"key":"customers","label":"New customers","value":"200"}],"decimals":0,"prefix":"Rp ","suffix":""},{"slug":"clv","abbr":"CLV","title":"Customer Lifetime Value","summary":"Total gross profit dari 1 customer selama dia terus beli dari bisnis kamu.","formula":"CLV = AOV × Purchases per year × Years as customer × Gross margin","calc":"aov * frequency * years * margin / 100","inputs":[{"key":"aov","label":"AOV (Rp)","value":"300.000"},{"key":"frequency","label":"Purchases per year","value":"4"},{"key":"years","label":"Years as customer","value":"2"},{"key":"margin","label":"Gross margin (%)","value":"40"}],"decimals":0,"prefix":"Rp ","suffix":""},{"slug":"ltv-cac-ratio","abbr":"LTV:CAC","title":"LTV:CAC Ratio","summary":"Perbandingan nilai customer dengan cost untuk mendapatkannya.","formula":"LTV:CAC = CLV ÷ CAC","calc":"clv / cac","inputs":[{"key":"clv","label":"CLV (Rp)","value":"960.000"},{"key":"cac","label":"CAC (Rp)","value":"250.000"}],"decimals":1,"prefix":"","suffix":"x"},{"slug":"cac-payback-period","abbr":"Payback","title":"CAC Payback Period","summary":"Berapa bulan sampai gross profit dari 1 customer menutup cost untuk mendapatkannya.","formula":"Payback = CAC ÷ (Monthly revenue per customer × Gross margin)","calc":"cac / (monthly * margin / 100)","inputs":[{"key":"cac","label":"CAC (Rp)","value":"250.000"},{"key":"monthly","label":"Monthly revenue per customer (Rp)","value":"100.000"},{"key":"margin","label":"Gross margin (%)","value":"40"}],"decimals":1,"prefix":"","suffix":" bulan"}]}]};
+(() => {
+  'use strict';
+  const fmt = (v, d, pre, suf) => pre + new Intl.NumberFormat('id-ID', { minimumFractionDigits: d, maximumFractionDigits: d }).format(v) + suf;
+  const parseID = raw => {
+    let t = String(raw).replace(/\s|Rp|%/gi, '');
+    if (t === '') return NaN;
+    if (/,/.test(t)) t = t.replace(/\./g, '').replace(',', '.');
+    else if (/^\d{1,3}(\.\d{3})+$/.test(t)) t = t.replace(/\./g, '');
+    return Number(t);
+  };
+  // Numbers, input keys, + - * / ( ). Never eval.
+  function compile(expr, keys) {
+    const tokens = expr.match(/\d+(?:\.\d+)?|[a-z_][a-z0-9_]*|[-+*/()]/g) || [];
+    if (tokens.join('') !== expr.replace(/\s+/g, '')) return null;
+    const prec = { '+': 1, '-': 1, '*': 2, '/': 2 }, out = [], ops = [];
+    for (const t of tokens) {
+      if (/^\d/.test(t)) out.push(Number(t));
+      else if (/^[a-z_]/.test(t)) { if (!keys.includes(t)) return null; out.push({ v: t }); }
+      else if (t === '(') ops.push(t);
+      else if (t === ')') { while (ops.length && ops[ops.length - 1] !== '(') out.push(ops.pop()); if (!ops.pop()) return null; }
+      else { while (ops.length && ops[ops.length - 1] !== '(' && prec[ops[ops.length - 1]] >= prec[t]) out.push(ops.pop()); ops.push(t); }
+    }
+    while (ops.length) { const o = ops.pop(); if (o === '(') return null; out.push(o); }
+    return vars => {
+      const s = [];
+      for (const t of out) {
+        if (typeof t === 'number') s.push(t);
+        else if (t.v) s.push(vars[t.v]);
+        else { const b = s.pop(), a = s.pop(); if (t === '/' && b === 0) return null; s.push(t === '+' ? a + b : t === '-' ? a - b : t === '*' ? a * b : a / b); }
+      }
+      return s.length === 1 && Number.isFinite(s[0]) ? s[0] : null;
+    };
+  }
+  const el = (tag, attrs, text) => { const n = document.createElement(tag); for (const k in attrs || {}) n.setAttribute(k, attrs[k]); if (text != null) n.textContent = text; return n; };
+  const main = document.getElementById('kpis');
+  for (const stage of DATA.stages) {
+    main.appendChild(el('h2', { id: 'stage-' + stage.key }, stage.label));
+    main.appendChild(el('p', { class: 'hint' }, stage.hint));
+    const grid = el('div', { class: 'grid' });
+    for (const k of stage.kpis) {
+      const card = el('section', { class: 'kpi', id: k.slug, 'aria-labelledby': 'h-' + k.slug });
+      card.appendChild(el('div', { class: 'abbr' }, k.abbr));
+      card.appendChild(el('h3', { id: 'h-' + k.slug }, k.title));
+      card.appendChild(el('p', {}, k.summary));
+      card.appendChild(el('div', { class: 'formula' }, k.formula));
+      const form = el('form', { novalidate: '' });
+      form.addEventListener('submit', e => e.preventDefault());
+      const inputs = [];
+      for (const i of k.inputs) {
+        const id = k.slug + '-' + i.key;
+        const lab = el('label', { for: id }, i.label);
+        const inp = el('input', { id, name: i.key, inputmode: 'decimal', autocomplete: 'off', value: i.value });
+        lab.appendChild(inp); form.appendChild(lab); inputs.push(inp);
+      }
+      const box = el('div', { class: 'out' });
+      box.appendChild(el('span', {}, (k.abbr || k.title) + ' kamu'));
+      const out = el('output', { 'aria-live': 'polite' });
+      const hint = el('p', { class: 'hintmsg' });
+      box.appendChild(out); box.appendChild(hint); form.appendChild(box);
+      card.appendChild(form);
+      const more = el('a', { class: 'more', href: 'https://github.com/arvyeste/repou/blob/main/kpi/' + k.slug + '.md' }, 'Penjelasan lengkap →');
+      card.appendChild(more);
+      const run = compile(k.calc, k.inputs.map(i => i.key));
+      const calc = () => {
+        const vars = {}; let missing = false;
+        inputs.forEach(i => { vars[i.name] = parseID(i.value); if (!Number.isFinite(vars[i.name])) missing = true; });
+        if (!run) { out.textContent = '–'; hint.textContent = 'Rumus tidak bisa dibaca.'; return; }
+        if (missing) { out.textContent = '–'; hint.textContent = 'Isi semua kolom dengan angka.'; return; }
+        const r = run(vars);
+        if (r === null) { out.textContent = '–'; hint.textContent = 'Hasilnya enggak bisa dihitung. Pastikan pembaginya lebih dari 0.'; return; }
+        out.textContent = fmt(r, k.decimals, k.prefix, k.suffix); hint.textContent = '';
+      };
+      form.addEventListener('input', calc); calc();
+      grid.appendChild(card);
+    }
+    main.appendChild(grid);
+  }
+  if (location.hash) { const t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
+})();
+</script>
+</body>
+</html>

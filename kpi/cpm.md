@@ -3,7 +3,7 @@
 > Cost yang kamu bayar untuk setiap 1.000 impressions.
 
 **Funnel stage:** Awareness · **Kategori:** Digital Marketing  
-**Kalkulator interaktif:** [Cost per Mille (CPM) di arvyeste.com](https://arvyeste.com/marketing-tools/kpi-library/cpm/)
+**Kalkulator:** [Hitung CPM di kalkulator lite](https://arvyeste.github.io/repou/#cpm)
 
 ## Yang kamu butuhkan
 
@@ -72,4 +72,4 @@ Data ini dari lebih dari 41.000 brand pengguna Triple Whale, kebanyakan e-commer
 
 ---
 
-Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY 4.0](../LICENSE).
+Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY-NC 4.0](../LICENSE): untuk edukasi dan keperluan non-komersial.

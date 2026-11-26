@@ -3,7 +3,7 @@
 > Total berapa kali iklan atau konten kamu ditampilkan.
 
 **Funnel stage:** Awareness · **Kategori:** Digital Marketing  
-**Kalkulator interaktif:** [Impressions di arvyeste.com](https://arvyeste.com/marketing-tools/kpi-library/impressions/)
+**Kalkulator:** [Hitung Impressions di kalkulator lite](https://arvyeste.github.io/repou/#impressions)
 
 ## Yang kamu butuhkan
 
@@ -68,4 +68,4 @@ Impressions itu angka volume, jadi enggak punya benchmark. Yang bisa dibandingka
 
 ---
 
-Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY 4.0](../LICENSE).
+Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY-NC 4.0](../LICENSE): untuk edukasi dan keperluan non-komersial.

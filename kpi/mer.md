@@ -3,7 +3,7 @@
 > Total revenue dibagi total marketing cost, dari semua channel sekaligus.
 
 **Funnel stage:** Revenue · **Kategori:** Digital Marketing  
-**Kalkulator interaktif:** [Marketing Efficiency Ratio (MER) di arvyeste.com](https://arvyeste.com/marketing-tools/kpi-library/mer/)
+**Kalkulator:** [Hitung MER di kalkulator lite](https://arvyeste.github.io/repou/#mer)
 
 ## Yang kamu butuhkan
 
@@ -74,4 +74,4 @@ MER yang sehat tergantung margin dan cost lain di bisnis kamu, jadi enggak ada b
 
 ---
 
-Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY 4.0](../LICENSE).
+Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY-NC 4.0](../LICENSE): untuk edukasi dan keperluan non-komersial.

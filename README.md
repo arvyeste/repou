@@ -2,7 +2,9 @@
 
 18 KPI digital marketing dalam Bahasa Indonesia: definisi, rumus, contoh hitungan dalam rupiah, benchmark dengan sumber, penyebab angka naik-turun, cara melacaknya, dan FAQ. Formatnya singkat dan langsung ke inti, jadi bisa kamu pakai sebagai contekan waktu bikin report, dashboard, atau tugas.
 
-Dibagikan untuk teman-teman kelas RevoU, dan boleh dipakai siapa pun. Versi interaktifnya, lengkap dengan kalkulator, ada di **[arvyeste.com/marketing-tools/kpi-library](https://arvyeste.com/marketing-tools/kpi-library/)**.
+Dibagikan untuk teman-teman kelas RevoU, dan boleh dipakai siapa pun untuk belajar.
+
+**Mau langsung hitung?** Buka **[Kalkulator KPI (lite)](https://arvyeste.github.io/repou/)**: 18 kalkulator dalam 1 halaman, tanpa grafik. Halaman yang sama juga ada di repo ini sebagai `index.html`, jadi bisa dibuka offline setelah kamu download.
 
 ## Daftar KPI
 
@@ -65,7 +67,7 @@ _Unit economics & LTV_
 
 - **Baca langsung di GitHub.** Klik nama KPI di tabel atas.
 - **Simpan buat dipakai sendiri.** Klik **Fork** atau **Code → Download ZIP**, lalu edit sesuai kebutuhan tim atau tugas kamu.
-- **Hitung angkanya.** Setiap halaman punya link ke kalkulator interaktif di arvyeste.com.
+- **Hitung angkanya.** Buka [kalkulator lite](https://arvyeste.github.io/repou/), atau file `index.html` di browser setelah download. Setiap halaman KPI juga punya link langsung ke kalkulatornya.
 
 ## Soal benchmark
 
@@ -75,8 +77,10 @@ Punya data benchmark Indonesia yang kredibel, atau nemu angka yang salah? Buka *
 
 ## Lisensi
 
-[Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). Kamu boleh menyalin, mengubah, dan membagikan ulang isi repo ini, termasuk untuk keperluan komersial, asal mencantumkan sumbernya. Contoh atribusi:
+[Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](LICENSE). Repo ini dibuat untuk **edukasi**. Kamu boleh menyalin, mengubah, dan membagikan ulang isinya untuk belajar, tugas, dan keperluan non-komersial lainnya, asal mencantumkan sumbernya. **Enggak boleh dipakai untuk tujuan komersial**, misalnya dijual atau dimasukkan ke produk dan jasa berbayar. Kalau mau pakai untuk keperluan komersial, hubungi Arvy dulu lewat [arvyeste.com](https://arvyeste.com/contact/).
 
-> KPI Library untuk Digital Marketing oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)), CC BY 4.0.
+Contoh atribusi:
+
+> KPI Library untuk Digital Marketing oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)), CC BY-NC 4.0.
 
 Angka benchmark dari pihak ketiga tetap milik sumber aslinya; cantumkan juga sumber itu kalau kamu mengutipnya.

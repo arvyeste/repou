@@ -3,7 +3,7 @@
 > Persentase kunjungan atau klik yang berakhir jadi conversion, misalnya purchase atau isi form.
 
 **Funnel stage:** Conversion · **Kategori:** Digital Marketing  
-**Kalkulator interaktif:** [Conversion Rate (CVR) di arvyeste.com](https://arvyeste.com/marketing-tools/kpi-library/conversion-rate/)
+**Kalkulator:** [Hitung CVR di kalkulator lite](https://arvyeste.github.io/repou/#conversion-rate)
 
 ## Yang kamu butuhkan
 
@@ -79,4 +79,4 @@ Data WordStream dihitung per klik iklan. Conversion rate per session di website 
 
 ---
 
-Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY 4.0](../LICENSE).
+Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY-NC 4.0](../LICENSE): untuk edukasi dan keperluan non-komersial.

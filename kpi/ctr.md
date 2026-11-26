@@ -3,7 +3,7 @@
 > Persentase impressions iklan yang berujung klik.
 
 **Funnel stage:** Traffic · **Kategori:** Digital Marketing  
-**Kalkulator interaktif:** [Click-through Rate (CTR) di arvyeste.com](https://arvyeste.com/marketing-tools/kpi-library/ctr/)
+**Kalkulator:** [Hitung CTR di kalkulator lite](https://arvyeste.github.io/repou/#ctr)
 
 ## Yang kamu butuhkan
 
@@ -81,4 +81,4 @@ CTR Search dan CTR media sosial enggak bisa dibandingkan langsung, karena niat p
 
 ---
 
-Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY 4.0](../LICENSE).
+Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY-NC 4.0](../LICENSE): untuk edukasi dan keperluan non-komersial.

@@ -3,7 +3,7 @@
 > Berapa bulan sampai gross profit dari 1 customer menutup cost untuk mendapatkannya.
 
 **Funnel stage:** Retention · **Kategori:** Digital Marketing  
-**Kalkulator interaktif:** [CAC Payback Period di arvyeste.com](https://arvyeste.com/marketing-tools/kpi-library/cac-payback-period/)
+**Kalkulator:** [Hitung Payback di kalkulator lite](https://arvyeste.github.io/repou/#cac-payback-period)
 
 ## Yang kamu butuhkan
 
@@ -72,4 +72,4 @@ Ini aturan praktis dari dunia SaaS, bukan rata-rata industri. Kalau arus kas kam
 
 ---
 
-Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY 4.0](../LICENSE).
+Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY-NC 4.0](../LICENSE): untuk edukasi dan keperluan non-komersial.

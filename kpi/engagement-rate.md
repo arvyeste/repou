@@ -3,7 +3,7 @@
 > Persentase session yang beneran berinteraksi dengan website kamu, menurut definisi GA4.
 
 **Funnel stage:** Traffic · **Kategori:** Digital Marketing  
-**Kalkulator interaktif:** [Engagement Rate (GA4) di arvyeste.com](https://arvyeste.com/marketing-tools/kpi-library/engagement-rate/)
+**Kalkulator:** [Hitung GA4 di kalkulator lite](https://arvyeste.github.io/repou/#engagement-rate)
 
 ## Yang kamu butuhkan
 
@@ -67,4 +67,4 @@ Engagement rate sangat tergantung jenis website dan sumber traffic-nya, jadi eng
 
 ---
 
-Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY 4.0](../LICENSE).
+Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY-NC 4.0](../LICENSE): untuk edukasi dan keperluan non-komersial.

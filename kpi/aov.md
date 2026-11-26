@@ -3,7 +3,7 @@
 > Nilai rata-rata 1 transaksi di toko kamu.
 
 **Funnel stage:** Revenue · **Kategori:** Digital Marketing  
-**Kalkulator interaktif:** [Average Order Value (AOV) di arvyeste.com](https://arvyeste.com/marketing-tools/kpi-library/aov/)
+**Kalkulator:** [Hitung AOV di kalkulator lite](https://arvyeste.github.io/repou/#aov)
 
 ## Yang kamu butuhkan
 
@@ -71,4 +71,4 @@ AOV sangat tergantung kategori produk dan harga. Data ini dari brand e-commerce 
 
 ---
 
-Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY 4.0](../LICENSE).
+Bagian dari [KPI Library untuk Digital Marketing](../README.md) oleh Arvy Este Chandra ([arvyeste.com](https://arvyeste.com/)). Lisensi [CC BY-NC 4.0](../LICENSE): untuk edukasi dan keperluan non-komersial.
